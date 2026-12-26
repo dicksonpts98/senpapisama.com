@@ -133,6 +133,14 @@ const GALLERY_META = {
   ],
   "newCollections": [
     {
+      "name": "Vinland Saga",
+      "sub": "Thorfinn",
+      "room": "featured",
+      "files": [
+        "15_Thorfinn.jpg"
+      ]
+    },
+    {
       "name": "Stardust Crusaders",
       "sub": "JoJo’s Bizarre Adventure",
       "room": "jojo",
@@ -171,6 +179,13 @@ const GALLERY_META = {
     }
   ],
   "drops": [
+    {
+      "added": "2026-12",
+      "name": "Vinland Saga",
+      "files": [
+        "15_Thorfinn.jpg"
+      ]
+    },
     {
       "added": "2026-11",
       "name": "Stardust Crusaders",
@@ -278,6 +293,11 @@ const GALLERY_META = {
     }
   ],
   "pieces": {
+    "15_Thorfinn.jpg": {
+      "mood": "ink",
+      "tint": "#A3202A",
+      "fr": "Vinland Saga"
+    },
     "15_Jotaro Kujo.jpg": {
       "mood": "dusk",
       "tint": "#A65BB3",

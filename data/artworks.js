@@ -30,6 +30,7 @@
 
 const ARTWORKS = [
   // ── NEW RELEASES (newest art goes here, on top) ──────────
+  { title: "Thorfinn",                  file: "15_Thorfinn.jpg",             series: "Featured", description: "Vinland Saga. Thorfinn kneels in a field gone red, arrows in his back, holding a girl safe against him. I have no enemies.", tags: ["anime", "vinland saga"] },
   { title: "Jotaro Kujo",               file: "15_Jotaro Kujo.jpg",          series: "JoJo's Bizarre Adventure", description: "Stardust Crusaders. Jotaro from below: the coat, the chain and the stare fill the frame, and the menace rises off his shoulder in violet.", tags: ["anime", "stardust crusaders"] },
   { title: "DIO",                       file: "15_DIO.jpg",                  series: "JoJo's Bizarre Adventure", description: "Stardust Crusaders. The other half of the pair: gold jacket, heart headband, fangs showing, and the menace in acid green on a yellow burst.", tags: ["anime", "stardust crusaders"] },
   { title: "Johnny Joestar",            file: "15_Johnny Joestar.jpg",       series: "JoJo's Bizarre Adventure", description: "Edit this description — tell the story behind this piece.", tags: ["anime", "steel ball run"] },
